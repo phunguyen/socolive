@@ -1,133 +1,145 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Truong Tuoi Dong Nai vs Ninh Binh FC" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/670d6a69e81a.png" group-title="VIE D1",18:00 12/12 Truong Tuoi Dong Nai vs Ninh Binh FC · A BỆU
+#EXTINF:-1 tvg-name="Brighton Hove Albion vs Manchester United" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/daa668edf3a2.png" group-title="ENG PR",19:30 02/01 Brighton Hove Albion vs Manchester United · BLV ĐỐM
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1797079150-0-0-09e4ca93a8e30fb52a0de7514bd2195d
-#EXTINF:-1 tvg-name="Truong Tuoi Dong Nai vs Ninh Binh FC" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/670d6a69e81a.png" group-title="VIE D1",18:00 12/12 Truong Tuoi Dong Nai vs Ninh Binh FC · CACAO
+https://pull.niur.live/live/stream-9912110_lhd.m3u8?txSecret=ef9793e6064f36e4943c4cd2a5e95ee7&txTime=6b394b58
+#EXTINF:-1 tvg-name="Brighton Hove Albion vs Manchester United" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/daa668edf3a2.png" group-title="ENG PR",19:30 02/01 Brighton Hove Albion vs Manchester United · TẠ BIÊN GIỚI
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797079151-0-0-4ad16c98aa8911f1cda123dc36a92848
-#EXTINF:-1 tvg-name="Truong Tuoi Dong Nai vs Ninh Binh FC" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/670d6a69e81a.png" group-title="VIE D1",18:00 12/12 Truong Tuoi Dong Nai vs Ninh Binh FC · BLV PIRLO
+https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798898952-0-0-e26646025b3476559b7afd1668c9eec7
+#EXTINF:-1 tvg-name="Brighton Hove Albion vs Manchester United" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/daa668edf3a2.png" group-title="ENG PR",19:30 02/01 Brighton Hove Albion vs Manchester United · BLV HEHE
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=9110c63ad626fccddedd16a06b0929b8&txTime=6b1d86be
-#EXTINF:-1 tvg-name="Truong Tuoi Dong Nai vs Ninh Binh FC" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/670d6a69e81a.png" group-title="VIE D1",18:00 12/12 Truong Tuoi Dong Nai vs Ninh Binh FC · BLV BÉO
+https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1798898953-0-0-9d16706e59994ee1fa3341f820e2b7bb
+#EXTINF:-1 tvg-name="Brighton Hove Albion vs Manchester United" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/daa668edf3a2.png" group-title="ENG PR",19:30 02/01 Brighton Hove Albion vs Manchester United · THẠCH TÚ
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=39a5ba8c35653d7e0103b81bbb508011&txTime=6b1d86be
-#EXTINF:-1 tvg-name="Truong Tuoi Dong Nai vs Ninh Binh FC" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/670d6a69e81a.png" group-title="VIE D1",18:00 12/12 Truong Tuoi Dong Nai vs Ninh Binh FC · BLV CÒ
+https://pull.niur.live/live/stream-9912116_lhd.m3u8?txSecret=62a5ac6425316435b0e930fbe943b989&txTime=6b394b58
+#EXTINF:-1 tvg-name="Brighton Hove Albion vs Manchester United" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/daa668edf3a2.png" group-title="ENG PR",19:30 02/01 Brighton Hove Albion vs Manchester United · BLV Củ Cải
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-582342_lhd.m3u8?auth_key=1797079150-0-0-0aaf399939b864d294a599295c116c60
-#EXTINF:-1 tvg-name="Truong Tuoi Dong Nai vs Ninh Binh FC" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/670d6a69e81a.png" group-title="VIE D1",18:00 12/12 Truong Tuoi Dong Nai vs Ninh Binh FC · LOGAN
+https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1798898952-0-0-c1fde611d252011a97d0b5eac90f6685
+#EXTINF:-1 tvg-name="Brighton Hove Albion vs Manchester United" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/daa668edf3a2.png" group-title="ENG PR",19:30 02/01 Brighton Hove Albion vs Manchester United · BLV TAP
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-552832_lhd.m3u8?auth_key=1797079150-0-0-47193182ae40da04b015c3fce3f1e128
-#EXTINF:-1 tvg-name="Hong Linh Ha Tinh vs SHB Da Nang" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/912c2ebf3e1c.png" group-title="VIE D1",18:00 12/12 Hong Linh Ha Tinh vs SHB Da Nang · VINFAST
+https://pull.niur.live/live/stream-9912041_lhd.m3u8?txSecret=fe9171845ed17822f6070c0209fbba13&txTime=6b394b58
+#EXTINF:-1 tvg-name="Brighton Hove Albion vs Manchester United" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/daa668edf3a2.png" group-title="ENG PR",19:30 02/01 Brighton Hove Albion vs Manchester United · CR Bưởi
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-617313_lhd.m3u8?auth_key=1797079151-0-0-29b25aa59069e34d1231bddac1ae2b2e
-#EXTINF:-1 tvg-name="Hong Linh Ha Tinh vs SHB Da Nang" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/912c2ebf3e1c.png" group-title="VIE D1",18:00 12/12 Hong Linh Ha Tinh vs SHB Da Nang · NHỊ CA
+https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=e112151b9469041fe78ab9ef13d33b7a&txTime=6b394b58
+#EXTINF:-1 tvg-name="Brighton Hove Albion vs Manchester United" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/daa668edf3a2.png" group-title="ENG PR",19:30 02/01 Brighton Hove Albion vs Manchester United · BLV CUỘI
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1797079151-0-0-c34fbef9fb368a320d48d7f352ffeb1c
-#EXTINF:-1 tvg-name="Hong Linh Ha Tinh vs SHB Da Nang" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/912c2ebf3e1c.png" group-title="VIE D1",18:00 12/12 Hong Linh Ha Tinh vs SHB Da Nang · BLV KAN
+https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1798898952-0-0-ef61e426ecb1127b80a81a039e3f7ab4
+#EXTINF:-1 tvg-name="Brighton Hove Albion vs Manchester United" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/daa668edf3a2.png" group-title="ENG PR",19:30 02/01 Brighton Hove Albion vs Manchester United · ZIDANE
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=57fa4a9d2d304ac911855699240234b8&txTime=6b1d86be
-#EXTINF:-1 tvg-name="Hong Linh Ha Tinh vs SHB Da Nang" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/912c2ebf3e1c.png" group-title="VIE D1",18:00 12/12 Hong Linh Ha Tinh vs SHB Da Nang · BLV RYO
+https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1798898952-0-0-0a46a2c3615ccb1ce0b8b5f8a7a33bef
+#EXTINF:-1 tvg-name="Brighton Hove Albion vs Manchester United" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/daa668edf3a2.png" group-title="ENG PR",19:30 02/01 Brighton Hove Albion vs Manchester United · CURRY
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niur.live/live/stream-602019_lhd.m3u8?txSecret=36ced324e1aa147e8a3f83188198d2fe&txTime=6b1d86bf
-#EXTINF:-1 tvg-name="Hertha Berlin vs SV Darmstadt 98" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/ac51f0463159.png" group-title="GER D2",19:00 12/12 Hertha Berlin vs SV Darmstadt 98 · BLV MESSI
+https://pull.niues.live/live/stream-622240_lhd.m3u8?auth_key=1798898953-0-0-5f07de3f9257fdd958a441eaf4a16a35
+#EXTINF:-1 tvg-name="Brighton Hove Albion vs Manchester United" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/daa668edf3a2.png" group-title="ENG PR",19:30 02/01 Brighton Hove Albion vs Manchester United · RICKHANTER
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1797079150-0-0-734cf4aadbc8523d02b780d5c4e7919b
-#EXTINF:-1 tvg-name="Hertha Berlin vs SV Darmstadt 98" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/ac51f0463159.png" group-title="GER D2",19:00 12/12 Hertha Berlin vs SV Darmstadt 98 · BLV LONG
+https://pull.niues.live/live/stream-9912122_lhd.m3u8?auth_key=1798898952-0-0-91c9a8f83527fd97e48151d1a9d5d0e4
+#EXTINF:-1 tvg-name="Brighton Hove Albion vs Manchester United" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/daa668edf3a2.png" group-title="ENG PR",19:30 02/01 Brighton Hove Albion vs Manchester United · BLV PIRLO
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niur.live/live/stream-9912136_lhd.m3u8?txSecret=228de123842dcd619599ef93016c0098&txTime=6b1d86be
-#EXTINF:-1 tvg-name="Hertha Berlin vs SV Darmstadt 98" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/ac51f0463159.png" group-title="GER D2",19:00 12/12 Hertha Berlin vs SV Darmstadt 98 · BLV COCA
+https://pull.niues.live/live/stream-9912127_lhd.m3u8?auth_key=1798898952-0-0-e8435470433e000eb797ab472f8a2c7b
+#EXTINF:-1 tvg-name="Brighton Hove Albion vs Manchester United" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/daa668edf3a2.png" group-title="ENG PR",19:30 02/01 Brighton Hove Albion vs Manchester United · Casting
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-327159_lhd.m3u8?auth_key=1797079150-0-0-1300a219da9dce80accefe031f571d27
-#EXTINF:-1 tvg-name="Hertha Berlin vs SV Darmstadt 98" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/ac51f0463159.png" group-title="GER D2",19:00 12/12 Hertha Berlin vs SV Darmstadt 98 · BLV CUỘI
+https://pull.niur.live/live/stream-121289_lhd.m3u8?txSecret=0621ec533fdcbe3517d741089da81c85&txTime=6b394b58
+#EXTINF:-1 tvg-name="Cagliari vs Genoa" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/9f97580f2cc6.png" group-title="ITA D1",18:30 02/01 Cagliari vs Genoa · BLV COCA
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1797079150-0-0-cc3869506b4a27d6df088685c50a85f3
-#EXTINF:-1 tvg-name="Hertha Berlin vs SV Darmstadt 98" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/ac51f0463159.png" group-title="GER D2",19:00 12/12 Hertha Berlin vs SV Darmstadt 98 · LOKA
+https://pull.niues.live/live/stream-327159_lhd.m3u8?auth_key=1798898952-0-0-be3d7fd0d489e40827de1342a41837c4
+#EXTINF:-1 tvg-name="Cagliari vs Genoa" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/9f97580f2cc6.png" group-title="ITA D1",18:30 02/01 Cagliari vs Genoa · LOGAN
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-9912133_lhd.m3u8?auth_key=1797079150-0-0-e8acd4c2b8aef6b94fe9863d049dec80
-#EXTINF:-1 tvg-name="Hertha Berlin vs SV Darmstadt 98" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/ac51f0463159.png" group-title="GER D2",19:00 12/12 Hertha Berlin vs SV Darmstadt 98 · BLV VIP
+https://pull.niues.live/live/stream-552832_lhd.m3u8?auth_key=1798898952-0-0-2f64de19d242b1cbb7c9b666ee71f75b
+#EXTINF:-1 tvg-name="Cagliari vs Genoa" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/9f97580f2cc6.png" group-title="ITA D1",18:30 02/01 Cagliari vs Genoa · BLV MESSI
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niur.live/live/stream-491873_lhd.m3u8?txSecret=a9f4b86c670b193610dfa6b267501f7d&txTime=6b1d86be
-#EXTINF:-1 tvg-name="XM Hai Phong FC vs Bac Ninh" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/590efa0aa363.png" group-title="VIE D1",18:00 12/12 XM Hai Phong FC vs Bac Ninh · BLV PEWPEW
+https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1798898952-0-0-1a72c7fd8b30ca37b56ab3bf117a3c72
+#EXTINF:-1 tvg-name="Cagliari vs Genoa" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/9f97580f2cc6.png" group-title="ITA D1",18:30 02/01 Cagliari vs Genoa · A MÂN
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1797079150-0-0-ebb7484ef1fb415881f18a7c707430b6
-#EXTINF:-1 tvg-name="XM Hai Phong FC vs Bac Ninh" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/590efa0aa363.png" group-title="VIE D1",18:00 12/12 XM Hai Phong FC vs Bac Ninh · BLV WUKONG
+https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1798898953-0-0-d664aa91a1573a81ad8e163c1bbbb787
+#EXTINF:-1 tvg-name="Cagliari vs Genoa" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/9f97580f2cc6.png" group-title="ITA D1",18:30 02/01 Cagliari vs Genoa · BLV CÒ
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niur.live/live/stream-511367_lhd.m3u8?txSecret=5b61698c893617a2f07a7aedb5e2348a&txTime=6b1d86be
-#EXTINF:-1 tvg-name="XM Hai Phong FC vs Bac Ninh" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/590efa0aa363.png" group-title="VIE D1",18:00 12/12 XM Hai Phong FC vs Bac Ninh · Ê TÔ
+https://pull.niues.live/live/stream-582342_lhd.m3u8?auth_key=1798898952-0-0-59c358e0185739423ec1af817971b2c6
+#EXTINF:-1 tvg-name="Cagliari vs Genoa" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/9f97580f2cc6.png" group-title="ITA D1",18:30 02/01 Cagliari vs Genoa · VINFAST
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-629154_lhd.m3u8?auth_key=1797079151-0-0-4e0236a06ad64e5a0ca18a2d9ac26958
-#EXTINF:-1 tvg-name="XM Hai Phong FC vs Bac Ninh" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/590efa0aa363.png" group-title="VIE D1",18:00 12/12 XM Hai Phong FC vs Bac Ninh · TUẤN CÙI
+https://pull.niues.live/live/stream-617313_lhd.m3u8?auth_key=1798898952-0-0-0532e5c1bc9b72a6aa06a13e0945372a
+#EXTINF:-1 tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/0bd9c0a709d1.png" group-title="SPA D1",20:00 02/01 Rayo Vallecano vs Atletico Madrid · BLV LONG
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-9912138_lhd.m3u8?auth_key=1797079150-0-0-49a48ed10b72521cf3e640586dc4639a
-#EXTINF:-1 tvg-name="Eintracht Braunschweig vs Karlsruher SC" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/df64e23d7a8e.png" group-title="GER D2",19:00 12/12 Eintracht Braunschweig vs Karlsruher SC · BLV RÔSI
+https://pull.niues.live/live/stream-9912136_lhd.m3u8?auth_key=1798898952-0-0-e622c8a842dd27d8834e42a44a06e15d
+#EXTINF:-1 tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/0bd9c0a709d1.png" group-title="SPA D1",20:00 02/01 Rayo Vallecano vs Atletico Madrid · ĐỖ TÚ TÀI
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niur.live/live/stream-9912102_lhd.m3u8?txSecret=0ec6f0ce0d662926e3ed12ea5b3b40fb&txTime=6b1d86be
-#EXTINF:-1 tvg-name="Eintracht Braunschweig vs Karlsruher SC" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/df64e23d7a8e.png" group-title="GER D2",19:00 12/12 Eintracht Braunschweig vs Karlsruher SC · JINWOO
+https://pull.niues.live/live/stream-607552_lhd.m3u8?auth_key=1798898952-0-0-fa1e2ef7a0bcb8f863dd9f15ccb20c8a
+#EXTINF:-1 tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/0bd9c0a709d1.png" group-title="SPA D1",20:00 02/01 Rayo Vallecano vs Atletico Madrid · BLV TOMIA
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1797079151-0-0-bd7c23f9e2b491d50b119b9130cc3189
-#EXTINF:-1 tvg-name="Eintracht Braunschweig vs Karlsruher SC" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/df64e23d7a8e.png" group-title="GER D2",19:00 12/12 Eintracht Braunschweig vs Karlsruher SC · BLV A TÚ
+https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1798898952-0-0-7931b5f0cdec25c7060da33b4acddc65
+#EXTINF:-1 tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/0bd9c0a709d1.png" group-title="SPA D1",20:00 02/01 Rayo Vallecano vs Atletico Madrid · BLV LUCAS
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-9912130_lhd.m3u8?auth_key=1797079150-0-0-f73c3aaf8cb137de75f3202fc8ff6b37
-#EXTINF:-1 tvg-name="Eintracht Braunschweig vs Karlsruher SC" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/df64e23d7a8e.png" group-title="GER D2",19:00 12/12 Eintracht Braunschweig vs Karlsruher SC · SẾU ĐẦU ĐỎ
+https://pull.niues.live/live/stream-304148_lhd.m3u8?auth_key=1798898952-0-0-806a56ec5b15f3df59ef34c51ce44cca
+#EXTINF:-1 tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/0bd9c0a709d1.png" group-title="SPA D1",20:00 02/01 Rayo Vallecano vs Atletico Madrid · REDBULL
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-627318_lhd.m3u8?auth_key=1797079151-0-0-b9b5c9630f57f1dacbbc70824c1f5eb0
-#EXTINF:-1 tvg-name="Erzurumspor FK vs Kasimpasa" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/0958c60bdc9c.png" group-title="TUR D1",17:30 12/12 Erzurumspor FK vs Kasimpasa · BLV CÁO
+https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1798898952-0-0-0d2a133e1c493525b8ec36e39f5d76db
+#EXTINF:-1 tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/0bd9c0a709d1.png" group-title="SPA D1",20:00 02/01 Rayo Vallecano vs Atletico Madrid · BLV RYO
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1797079150-0-0-7585ff8ed9d4c8ec93792293c733185e
-#EXTINF:-1 tvg-name="Erzurumspor FK vs Kasimpasa" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/0958c60bdc9c.png" group-title="TUR D1",17:30 12/12 Erzurumspor FK vs Kasimpasa · MEOMEO
+https://pull.niur.live/live/stream-602019_lhd.m3u8?txSecret=2b6673a87ab7f36bac57071c5737c9fe&txTime=6b394b58
+#EXTINF:-1 tvg-name="Eibar vs Real Sociedad B" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/918f33fe2e0e.png" group-title="SPA D2",20:00 02/01 Eibar vs Real Sociedad B · BLV ENZO
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-630172_lhd.m3u8?auth_key=1797079151-0-0-a6cea9908cbf70de44136e566c35f244
-#EXTINF:-1 tvg-name="Erzurumspor FK vs Kasimpasa" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/0958c60bdc9c.png" group-title="TUR D1",17:30 12/12 Erzurumspor FK vs Kasimpasa · BLV YONE
+https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1798898952-0-0-1b2dd984663236332a5bef4963e3be4e
+#EXTINF:-1 tvg-name="Eibar vs Real Sociedad B" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/918f33fe2e0e.png" group-title="SPA D2",20:00 02/01 Eibar vs Real Sociedad B · BLV CÁO
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1797079150-0-0-fd2160ac4da81ccf21ceb0f2c9478727
-#EXTINF:-1 tvg-name="Bordo Bandirma vs Fenerbahce" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/e61c27cfd665.png" group-title="Super Ligi",17:00 12/12 Bordo Bandirma vs Fenerbahce · BLV HENRY
+https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1798898952-0-0-b1ae5894df7de0d894a7514be1f15bc3
+#EXTINF:-1 tvg-name="Dubai United vs Al-Ain FC" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/acee04032eb8.png" group-title="UAE LP",19:55 02/01 Dubai United vs Al-Ain FC · BLV WUKONG
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1797079150-0-0-779373ec5fb25e0b08421889a1756212
-#EXTINF:-1 tvg-name="Beijing vs Tianjin" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/b6841ec70bfb.png" group-title="CBA",18:35 12/12 Beijing vs Tianjin · CHAN SENA
+https://pull.niur.live/live/stream-511367_lhd.m3u8?txSecret=00c0016b1af13f682cecabfeaa97b82c&txTime=6b394b58
+#EXTINF:-1 tvg-name="Dubai United vs Al-Ain FC" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/acee04032eb8.png" group-title="UAE LP",19:55 02/01 Dubai United vs Al-Ain FC · BLV DOGI
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1797079150-0-0-5ef07e02e1d58fe0bf7b6d035cf57051
-#EXTINF:-1 tvg-name="Beijing vs Tianjin" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/b6841ec70bfb.png" group-title="CBA",18:35 12/12 Beijing vs Tianjin · HUNTER
+https://pull.niur.live/live/stream-632627_lhd.m3u8?txSecret=0386dbfb08ec0acb4f8b36c95c71cb60&txTime=6b394b59
+#EXTINF:-1 tvg-name="Dubai United vs Al-Ain FC" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/acee04032eb8.png" group-title="UAE LP",19:55 02/01 Dubai United vs Al-Ain FC · TUẤN CÙI
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1797079150-0-0-b71a62b84a0dcbc8eb3795323db54861
-#EXTINF:-1 tvg-name="Holstein Kiel vs Hannover 96" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/d67fa2b5e085.png" group-title="GER D2",19:00 12/12 Holstein Kiel vs Hannover 96 · BLV VOI
+https://pull.niues.live/live/stream-9912138_lhd.m3u8?auth_key=1798898952-0-0-98e1d5b847ad4fbb964c19e41ea3e592
+#EXTINF:-1 tvg-name="Dubai United vs Al-Ain FC" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/acee04032eb8.png" group-title="UAE LP",19:55 02/01 Dubai United vs Al-Ain FC · PEANUT
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-9912114_lhd.m3u8?auth_key=1797079150-0-0-b237aa0443d59a00baae4ffc7320a055
-#EXTINF:-1 tvg-name="Holstein Kiel vs Hannover 96" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/d67fa2b5e085.png" group-title="GER D2",19:00 12/12 Holstein Kiel vs Hannover 96 · BLV BẢY
+https://pull.niues.live/live/stream-620084_lhd.m3u8?auth_key=1798898953-0-0-e8d6e4946143a233ffa529c512969d8c
+#EXTINF:-1 tvg-name="Melaka FC vs Terengganu FC" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/ef2212389d18.png" group-title="MAS SL",19:15 02/01 Melaka FC vs Terengganu FC · MP3
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-621843_lhd.m3u8?auth_key=1797079151-0-0-ed936e007bb59e983d4c9c5a684d4eae
-#EXTINF:-1 tvg-name="Holstein Kiel vs Hannover 96" tvg-logo="https://phunguyen.github.io/socolive/logos/20261212/d67fa2b5e085.png" group-title="GER D2",19:00 12/12 Holstein Kiel vs Hannover 96 · BÒ TƯƠI
+https://pull.niues.live/live/stream-621840_lhd.m3u8?auth_key=1798898953-0-0-278cc09d55a9c4aecf860022e635c32d
+#EXTINF:-1 tvg-name="Dundee F.C. vs Dundee United" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/90df96953e0b.png" group-title="SCO PR",19:30 02/01 Dundee F.C. vs Dundee United · KENCHU
 #EXTVLCOPT:http-referrer=https://socoliveaus.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
-https://pull.niues.live/live/stream-620797_lhd.m3u8?auth_key=1797079151-0-0-c7ff4f81e2cec4ec50866b99c698e98b
+https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1798898953-0-0-c4e6949c18a14a8ed0c3cdff6d30944d
+#EXTINF:-1 tvg-name="Dundee F.C. vs Dundee United" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/90df96953e0b.png" group-title="SCO PR",19:30 02/01 Dundee F.C. vs Dundee United · TRÀ ĐÁ
+#EXTVLCOPT:http-referrer=https://socoliveaus.co/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
+https://pull.niues.live/live/stream-603914_lhd.m3u8?auth_key=1798898952-0-0-87b1250f4293ac544e018fc23348ee4c
+#EXTINF:-1 tvg-name="Al Dhafra FC vs Ajman" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/1c281e8830a2.png" group-title="UAE LP",19:55 02/01 Al Dhafra FC vs Ajman · MEOMEO
+#EXTVLCOPT:http-referrer=https://socoliveaus.co/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
+https://pull.niues.live/live/stream-630172_lhd.m3u8?auth_key=1798898953-0-0-504c71cbb8172d5baebd9e065d5f8f12
+#EXTINF:-1 tvg-name="Torino vs Venezia" tvg-logo="https://phunguyen.github.io/socolive/logos/20270102/4eeab583dcb9.png" group-title="ITA D1",21:00 02/01 Torino vs Venezia · BOSS
+#EXTVLCOPT:http-referrer=https://socoliveaus.co/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36
+https://pull.niues.live/live/stream-620504_lhd.m3u8?auth_key=1798898953-0-0-339c477f2ba530956dc3a7e5861ccbbc
